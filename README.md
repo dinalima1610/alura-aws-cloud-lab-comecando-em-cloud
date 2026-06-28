@@ -87,5 +87,4 @@ arquivos publicados são uma documentação própria e higienizada da prática.
 
 Desenvolvido por **Diná Andrade Lima**
 - **LinkedIn:** https://www.linkedin.com/in/diná-andrade-lima/
-- **E-mail:** dinalima.dal@gmail.com
 - **GitHub:** [@dinalima1610](https://github.com/dinalima1610)

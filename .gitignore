@@ -1,5 +1,3 @@
-.firecrawl/
-
 *.pem
 *.key
 *.p12
