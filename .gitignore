@@ -1,0 +1,12 @@
+.firecrawl/
+
+*.pem
+*.key
+*.p12
+*.pfx
+
+.env
+status_instancias.txt
+awscliv2.zip
+aws/
+Thumbs.db
